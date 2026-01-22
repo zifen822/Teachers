@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>منصة التنظيم المدرسي والموارد التعليمية</title>
+  <meta name="description" content="منصة مرجعية لتنظيم وتجميع الأدلة واللوائح والخدمات التعليمية من مصادرها الرسمية." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="top">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">📚</div>
+      <div>
+        <h1>منصة التنظيم المدرسي والموارد التعليمية</h1>
+        <p class="sub">مرجع تنظيمي وتعليمي لتجميع الأدلّة واللوائح والخدمات من مصادرها الرسمية</p>
+      </div>
+    </div>
+
+    <div class="tools">
+      <input id="search" type="search" placeholder="ابحث عن رابط أو خدمة…" autocomplete="off" />
+      <div class="meta">
+        <span id="visits" class="chip">أنت الزائر رقم —</span>
+        <span id="lastUpdate" class="chip">آخر تحديث: —</span>
+      </div>
+    </div>
+  </header>
+
+  <section id="banner" class="banner" role="status" aria-live="polite">
+    <div class="banner__text">
+      تمت إضافة <strong id="newCount">0</strong> عنصر جديد خلال <strong>اليومين</strong> الماضيين.
+    </div>
+    <button id="hideBanner" class="banner__btn" type="button">إخفاء</button>
+  </section>
+
+  <main class="container">
+    <section class="notice">
+      <div class="notice__icon">ℹ️</div>
+      <div class="notice__text">
+        <strong>تنويه:</strong> هذه المنصة مرجع تنظيمي وتعليمي لتجميع الأدلّة واللوائح والخدمات من مصادرها الرسمية.
+      </div>
+    </section>
+
+    <nav class="jump">
+      <a href="#guides">الأدلّة والأنظمة</a>
+      <a href="#platforms">المنصات التعليمية</a>
+      <a href="#support">ركن الدعم المدرسي</a>
+    </nav>
+
+    <section id="guides" class="block">
+      <h2>الأدلّة والأنظمة</h2>
+      <div class="grid" id="guidesGrid"></div>
+    </section>
+
+    <section id="platforms" class="block">
+      <h2>المنصات التعليمية</h2>
+      <div class="grid" id="platformsGrid"></div>
+    </section>
+
+    <section id="support" class="block">
+      <h2>ركن الدعم المدرسي</h2>
+      <p class="muted">
+        يتم حاليًا تجميع السجلات والملفات التي تخدم قائد المدرسة وسيُتاح الوصول إليها تباعًا بإذن الله.
+      </p>
+      <div class="grid" id="supportGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© إعداد وتصميم: <strong id="ownerName">اسمك هنا</strong></span>
+    <span class="dot">•</span>
+    <span id="visitorFooter">أنت الزائر رقم —</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
